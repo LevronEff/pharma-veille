@@ -1,40 +1,26 @@
 {
-  "updatedAt": "2026-11-29T12:53:19+00:00",
+  "updatedAt": "2026-11-30T14:49:26+00:00",
   "sources": {
     "Jooble": {
       "ok": true,
-      "count": 35,
-      "updatedAt": "2026-11-29T12:53:28+00:00"
+      "count": 29,
+      "updatedAt": "2026-11-30T14:49:38+00:00"
     }
   },
   "offers": [
     {
-      "sourceId": "jb--4398412333496492581",
-      "status": "À vérifier",
-      "title": "Préparateur en pharmacie hospitalière H/F Chimiothérapie / Paris Ouest",
-      "employer": "Madeline RH",
-      "location": "Boulogne-Billancourt",
-      "contract": "À vérifier",
-      "date": "2026-11-28",
+      "sourceId": "jb-6886176711233134946",
+      "status": "Nouvelle",
+      "title": "Préparateur en Pharmacie (F/H)",
+      "employer": "Hôpital Américain de Paris",
+      "location": "Neuilly-sur-Seine, Hauts-de-Seine",
+      "contract": "CDD",
+      "date": "2026-11-12",
       "pay": "Non communiqué",
       "adequation": "Élevée",
       "diploma": "",
-      "note": "...internationale) et un niveau élevé de satisfaction patients. Il propose un modèle d'exercice axé sur la pha · Temps plein",
-      "link": "https://fr.jooble.org/desc/-4398412333496492581"
-    },
-    {
-      "sourceId": "jb--6130536125466208361",
-      "status": "À vérifier",
-      "title": "Préparateur en pharmacie hospitalière en U.C.P.C. - P.U.I. F/H",
-      "employer": "PARIS SACLAY - PARE",
-      "location": "Boulogne-Billancourt",
-      "contract": "Intérim",
-      "date": "2026-11-10",
-      "pay": "2 000 € a 4 100 €",
-      "adequation": "Moyenne",
-      "diploma": "",
-      "note": "...stocks de médicaments et fluides médicaux - Réalisation de préparations galéniques, reconstitution des anti · Intérimaire",
-      "link": "https://fr.jooble.org/jdp/-6130536125466208361"
+      "note": "Préparateur en Pharmacie (F/H) dmvftl48vu L'Hôpital Américain de Paris recherche un(e) préparateur en pharmaci · Intérimaire",
+      "link": "https://fr.jooble.org/jdp/6886176711233134946"
     },
     {
       "sourceId": "jb-9046363902690053694",
@@ -65,32 +51,32 @@
       "link": "https://fr.jooble.org/jdp/-3077268118394657346"
     },
     {
-      "sourceId": "jb--6998619213652836900",
-      "status": "Nouvelle",
-      "title": "Préparateur en pharmacie UFAQ F/H",
-      "employer": "Non communiqué",
-      "location": "Paris",
-      "contract": "À vérifier",
-      "date": "2026-10-16",
-      "pay": "Non communiqué",
-      "adequation": "Moyenne",
-      "diploma": "",
-      "note": "...Accompagnement pour la mise en place des procédures Organisation et enregistrement des formations Activité · Temps plein",
-      "link": "https://fr.jooble.org/jdp/-6998619213652836900"
-    },
-    {
-      "sourceId": "jb--5999060118749079683",
+      "sourceId": "jb--4398412333496492581",
       "status": "À vérifier",
-      "title": "Préparateur en Pharmacie Hospitalière H/F",
-      "employer": "Non communiqué",
-      "location": "Montreuil",
+      "title": "Préparateur en pharmacie hospitalière H/F Chimiothérapie / Paris Ouest",
+      "employer": "Madeline RH",
+      "location": "Boulogne-Billancourt",
       "contract": "À vérifier",
-      "date": "2026-10-29",
-      "pay": "2 159.5 €",
+      "date": "2026-11-30",
+      "pay": "Non communiqué",
       "adequation": "Élevée",
       "diploma": "",
-      "note": "...professionnels et l'Institut de Formation Robert Ballanger, qui prépare aux diplômes d'infirmier, auxiliair",
-      "link": "https://fr.jooble.org/jdp/-5999060118749079683"
+      "note": "...internationale) et un niveau élevé de satisfaction patients. Il propose un modèle d'exercice axé sur la pha · Temps plein",
+      "link": "https://fr.jooble.org/desc/-4398412333496492581"
+    },
+    {
+      "sourceId": "jb--6130536125466208361",
+      "status": "À vérifier",
+      "title": "Préparateur en pharmacie hospitalière en U.C.P.C. - P.U.I. F/H",
+      "employer": "PARIS SACLAY - PARE",
+      "location": "Boulogne-Billancourt",
+      "contract": "Intérim",
+      "date": "2026-11-10",
+      "pay": "2 000 € a 4 100 €",
+      "adequation": "Moyenne",
+      "diploma": "",
+      "note": "...stocks de médicaments et fluides médicaux - Réalisation de préparations galéniques, reconstitution des anti · Intérimaire",
+      "link": "https://fr.jooble.org/jdp/-6130536125466208361"
     },
     {
       "sourceId": "jb-1169828972075098550",
@@ -107,32 +93,18 @@
       "link": "https://fr.jooble.org/jdp/1169828972075098550"
     },
     {
-      "sourceId": "jb-6886176711233134946",
+      "sourceId": "jb-2185622858811045434",
       "status": "Nouvelle",
-      "title": "Préparateur en Pharmacie (F/H)",
-      "employer": "Hôpital Américain de Paris",
-      "location": "Neuilly-sur-Seine, Hauts-de-Seine",
+      "title": "Préparateur en pharmacie (H/F) - pharmacie HAD",
+      "employer": "FONDATION SANTE SERVICE",
+      "location": "Villeneuve-la-Garenne, Hauts-de-Seine",
       "contract": "CDD",
-      "date": "2026-11-12",
-      "pay": "Non communiqué",
+      "date": "2026-11-26",
+      "pay": "25k € a 35k €/an",
       "adequation": "Élevée",
       "diploma": "",
-      "note": "Préparateur en Pharmacie (F/H) dmvftl48vu L'Hôpital Américain de Paris recherche un(e) préparateur en pharmaci · Intérimaire",
-      "link": "https://fr.jooble.org/jdp/6886176711233134946"
-    },
-    {
-      "sourceId": "jb--8236962264906227882",
-      "status": "Nouvelle",
-      "title": "PRÉPARATEUR EN PHARMACIE (F/H) CDD DE 6 MOIS À PARIS",
-      "employer": "Appel Médical - Groupe Randstad",
-      "location": "Paris",
-      "contract": "CDD",
-      "date": "2026-11-10",
-      "pay": "Non communiqué",
-      "adequation": "Moyenne",
-      "diploma": "",
-      "note": "PRÉPARATEUR EN PHARMACIE (F/H) CDD DE 6 MOIS À PARIS CDD du 14/12/2026 au 25/06/2027, horaires 09h30-17h30, ac · Intérimaire",
-      "link": "https://fr.jooble.org/jdp/-8236962264906227882"
+      "note": "...pour recevoir le lien de connexion. Votre mission: Dans le cadre de son développement, la Pharmacie à Usage · Intérimaire",
+      "link": "https://fr.jooble.org/jdp/2185622858811045434"
     },
     {
       "sourceId": "jb-4831332890215453575",
@@ -149,18 +121,18 @@
       "link": "https://fr.jooble.org/jdp/4831332890215453575"
     },
     {
-      "sourceId": "jb--3545550819903304189",
+      "sourceId": "jb--8236962264906227882",
       "status": "Nouvelle",
-      "title": "Préparateur en pharmacie (H/F) - pharmacie HAD",
-      "employer": "Fondation Santé Service",
-      "location": "Villeneuve-la-Garenne, Hauts-de-Seine",
+      "title": "PRÉPARATEUR EN PHARMACIE (F/H) CDD DE 6 MOIS À PARIS",
+      "employer": "Appel Médical - Groupe Randstad",
+      "location": "Paris",
       "contract": "CDD",
-      "date": "2026-11-28",
-      "pay": "25k € a 35k €/an",
-      "adequation": "Élevée",
+      "date": "2026-11-10",
+      "pay": "Non communiqué",
+      "adequation": "Moyenne",
       "diploma": "",
-      "note": "...pour recevoir le lien de connexion. Dans le cadre de notre développement, la Pharmacie à Usage Interne de l · Intérimaire",
-      "link": "https://fr.jooble.org/jdp/-3545550819903304189"
+      "note": "PRÉPARATEUR EN PHARMACIE (F/H) CDD DE 6 MOIS À PARIS CDD du 14/12/2026 au 25/06/2027, horaires 09h30-17h30, ac · Intérimaire",
+      "link": "https://fr.jooble.org/jdp/-8236962264906227882"
     },
     {
       "sourceId": "jb-4660313742521245352",
@@ -191,6 +163,48 @@
       "link": "https://fr.jooble.org/jdp/-608539108302423895"
     },
     {
+      "sourceId": "jb--6660105737656112845",
+      "status": "Nouvelle",
+      "title": "Préparateur en pharmacie H/F - Garches 92",
+      "employer": "JoberGroup",
+      "location": "Garches, Hauts-de-Seine",
+      "contract": "À vérifier",
+      "date": "2026-11-28",
+      "pay": "21.6k € a 30k €/an",
+      "adequation": "Moyenne",
+      "diploma": "",
+      "note": "...paramédical à votre écoute. Un service 100% gratuit dont 99% de nos candidats sont satisfaits. Présentation",
+      "link": "https://fr.jooble.org/jdp/-6660105737656112845"
+    },
+    {
+      "sourceId": "jb-3855463485004862156",
+      "status": "Nouvelle",
+      "title": "Préparateur en pharmacie H/F - Rueil-Malmaison 92",
+      "employer": "Emploi Aide préparateur en pharmacie Rueil-Malmaison 92 | Jo...",
+      "location": "Rueil-Malmaison, Hauts-de-Seine",
+      "contract": "CDI",
+      "date": "2026-11-30",
+      "pay": "1 800 € a 2 500 €",
+      "adequation": "Moyenne",
+      "diploma": "",
+      "note": "Préparateur en pharmacie H/F - Rueil-Malmaison 92 Emploi Préparateur en pharmacie H/F - Rueil-Malmaison 92 Nou · Temps plein",
+      "link": "https://fr.jooble.org/jdp/3855463485004862156"
+    },
+    {
+      "sourceId": "jb--7759441947266886564",
+      "status": "Nouvelle",
+      "title": "Préparateur en pharmacie H/F - Nanterre 92",
+      "employer": "JoberGroup",
+      "location": "Nanterre, 92000",
+      "contract": "À vérifier",
+      "date": "2026-11-27",
+      "pay": "20.4k € a 26.4k €/an",
+      "adequation": "Moyenne",
+      "diploma": "",
+      "note": "...paramédical à votre écoute. Un service 100% gratuit dont 99% de nos candidats sont satisfaits. Présentation",
+      "link": "https://fr.jooble.org/jdp/-7759441947266886564"
+    },
+    {
       "sourceId": "jb--7282918057562962550",
       "status": "Nouvelle",
       "title": "Préparateur en pharmacie hospitalière F/H",
@@ -203,48 +217,6 @@
       "diploma": "",
       "note": "...gériatrique. Votre mission: - Gestion, approvisionnements, préparation, détention, distribution des médicam · Intérimaire",
       "link": "https://fr.jooble.org/jdp/-7282918057562962550"
-    },
-    {
-      "sourceId": "jb-8326159174388182389",
-      "status": "Nouvelle",
-      "title": "Préparateur en pharmacie (H/F)",
-      "employer": "Pharmacie du Coeur de Ville",
-      "location": "Le Plessis-Robinson, Hauts-de-Seine",
-      "contract": "À vérifier",
-      "date": "2026-10-27",
-      "pay": "Non communiqué",
-      "adequation": "Moyenne",
-      "diploma": "",
-      "note": "... Pharmacie du coeur ville au Plessis-Robinson (92) recrute un(e) préparateur( trice) diplômé(e). Suite à un · Temps plein",
-      "link": "https://fr.jooble.org/jdp/8326159174388182389"
-    },
-    {
-      "sourceId": "jb--6915598977575562434",
-      "status": "Nouvelle",
-      "title": "Préparateur en pharmacie - H/F",
-      "employer": "Non communiqué",
-      "location": "Paris 5e",
-      "contract": "CDI",
-      "date": "2026-11-12",
-      "pay": "Non communiqué",
-      "adequation": "Élevée",
-      "diploma": "",
-      "note": "...MISSION L'Hôpital Privé Geoffroy Saint-Hilaire recherche un(e) préparateur( trice) en Contrat à Durée Indét · Temps plein",
-      "link": "https://fr.jooble.org/jdp/-6915598977575562434"
-    },
-    {
-      "sourceId": "jb-8810160554096451918",
-      "status": "Nouvelle",
-      "title": "Préparateur en pharmacie H/F - Nanterre 92",
-      "employer": "Emploi Aide préparateur en pharmacie Nanterre 92 | JoberGrou...",
-      "location": "Nanterre, 92000",
-      "contract": "À vérifier",
-      "date": "2026-11-28",
-      "pay": "1 700 € a 2 200 €",
-      "adequation": "Moyenne",
-      "diploma": "",
-      "note": "Préparateur en pharmacie H/F - Nanterre 92 Emploi Préparateur en pharmacie H/F - Nanterre 92 Vous êtes prépara · Temps plein",
-      "link": "https://fr.jooble.org/jdp/8810160554096451918"
     },
     {
       "sourceId": "jb-2340016911061393097",
@@ -261,46 +233,18 @@
       "link": "https://fr.jooble.org/jdp/2340016911061393097"
     },
     {
-      "sourceId": "jb--6660105737656112845",
+      "sourceId": "jb--6915598977575562434",
       "status": "Nouvelle",
-      "title": "Préparateur en pharmacie H/F - Garches 92",
-      "employer": "JoberGroup",
-      "location": "Garches, Hauts-de-Seine",
-      "contract": "À vérifier",
-      "date": "2026-11-28",
-      "pay": "21.6k € a 30k €/an",
-      "adequation": "Moyenne",
+      "title": "Préparateur en pharmacie - H/F",
+      "employer": "Non communiqué",
+      "location": "Paris 5e",
+      "contract": "CDI",
+      "date": "2026-11-12",
+      "pay": "Non communiqué",
+      "adequation": "Élevée",
       "diploma": "",
-      "note": "...paramédical à votre écoute. Un service 100% gratuit dont 99% de nos candidats sont satisfaits. Présentation",
-      "link": "https://fr.jooble.org/jdp/-6660105737656112845"
-    },
-    {
-      "sourceId": "jb-6361342883927293866",
-      "status": "Nouvelle",
-      "title": "Préparateur en pharmacie H/F - Rueil-Malmaison 92",
-      "employer": "JoberGroup",
-      "location": "Rueil-Malmaison, Hauts-de-Seine",
-      "contract": "À vérifier",
-      "date": "2026-11-29",
-      "pay": "21.6k € a 30k €/an",
-      "adequation": "Moyenne",
-      "diploma": "",
-      "note": "...paramédical à votre écoute. Un service 100% gratuit dont 99% de nos candidats sont satisfaits. Présentation",
-      "link": "https://fr.jooble.org/jdp/6361342883927293866"
-    },
-    {
-      "sourceId": "jb-6842773995123034429",
-      "status": "Nouvelle",
-      "title": "PRÉPARATEUR EN PHARMACIE (F/H) CDD MARS 2027",
-      "employer": "Appel Médical - Groupe Randstad",
-      "location": "L'Haÿ-les-Roses, Val-de-Marne",
-      "contract": "CDD",
-      "date": "2026-11-10",
-      "pay": "2 300 €",
-      "adequation": "Moyenne",
-      "diploma": "",
-      "note": "PRÉPARATEUR EN PHARMACIE (F/H) CDD MARS 2027 CDD du 15 mars au 9 avril 2027. Du lundi au vendredi, 9h-17h avec · Intérimaire",
-      "link": "https://fr.jooble.org/jdp/6842773995123034429"
+      "note": "...MISSION L'Hôpital Privé Geoffroy Saint-Hilaire recherche un(e) préparateur( trice) en Contrat à Durée Indét · Temps plein",
+      "link": "https://fr.jooble.org/jdp/-6915598977575562434"
     },
     {
       "sourceId": "jb--313748207234785779",
@@ -331,20 +275,6 @@
       "link": "https://fr.jooble.org/jdp/-5771015318665169627"
     },
     {
-      "sourceId": "jb--186380714070363878",
-      "status": "Nouvelle",
-      "title": "Préparateur en pharmacie hospitalière F/H",
-      "employer": "Non communiqué",
-      "location": "Clamart, Hauts-de-Seine",
-      "contract": "Intérim",
-      "date": "2026-11-19",
-      "pay": "Non communiqué",
-      "adequation": "Élevée",
-      "diploma": "",
-      "note": "- Gestion, approvisionnements, préparation, détention, distribution des médicaments et des dispositifs médicau · Intérimaire",
-      "link": "https://fr.jooble.org/jdp/-186380714070363878"
-    },
-    {
       "sourceId": "jb-1405002025583569030",
       "status": "Nouvelle",
       "title": "Préparateur en pharmacie hospitalière - h/f",
@@ -359,18 +289,32 @@
       "link": "https://fr.jooble.org/jdp/1405002025583569030"
     },
     {
-      "sourceId": "jb--7759441947266886564",
+      "sourceId": "jb-6361342883927293866",
       "status": "Nouvelle",
-      "title": "Préparateur en pharmacie H/F - Nanterre 92",
+      "title": "Préparateur en pharmacie H/F - Rueil-Malmaison 92",
       "employer": "JoberGroup",
-      "location": "Nanterre, 92000",
+      "location": "Rueil-Malmaison, Hauts-de-Seine",
       "contract": "À vérifier",
-      "date": "2026-11-27",
-      "pay": "20.4k € a 26.4k €/an",
+      "date": "2026-11-29",
+      "pay": "21.6k € a 30k €/an",
       "adequation": "Moyenne",
       "diploma": "",
       "note": "...paramédical à votre écoute. Un service 100% gratuit dont 99% de nos candidats sont satisfaits. Présentation",
-      "link": "https://fr.jooble.org/jdp/-7759441947266886564"
+      "link": "https://fr.jooble.org/jdp/6361342883927293866"
+    },
+    {
+      "sourceId": "jb-8810160554096451918",
+      "status": "Nouvelle",
+      "title": "Préparateur en pharmacie H/F - Nanterre 92",
+      "employer": "Emploi Aide préparateur en pharmacie Nanterre 92 | JoberGrou...",
+      "location": "Nanterre, 92000",
+      "contract": "À vérifier",
+      "date": "2026-11-28",
+      "pay": "1 700 € a 2 200 €",
+      "adequation": "Moyenne",
+      "diploma": "",
+      "note": "Préparateur en pharmacie H/F - Nanterre 92 Emploi Préparateur en pharmacie H/F - Nanterre 92 Vous êtes prépara · Temps plein",
+      "link": "https://fr.jooble.org/jdp/8810160554096451918"
     },
     {
       "sourceId": "jb--4885683019949233928",
@@ -387,32 +331,18 @@
       "link": "https://fr.jooble.org/jdp/-4885683019949233928"
     },
     {
-      "sourceId": "jb-2185622858811045434",
+      "sourceId": "jb--3545550819903304189",
       "status": "Nouvelle",
       "title": "Préparateur en pharmacie (H/F) - pharmacie HAD",
-      "employer": "FONDATION SANTE SERVICE",
+      "employer": "Fondation Santé Service",
       "location": "Villeneuve-la-Garenne, Hauts-de-Seine",
       "contract": "CDD",
-      "date": "2026-11-26",
+      "date": "2026-11-28",
       "pay": "25k € a 35k €/an",
       "adequation": "Élevée",
       "diploma": "",
-      "note": "...pour recevoir le lien de connexion. Votre mission: Dans le cadre de son développement, la Pharmacie à Usage · Intérimaire",
-      "link": "https://fr.jooble.org/jdp/2185622858811045434"
-    },
-    {
-      "sourceId": "jb--6653303349508641495",
-      "status": "Nouvelle",
-      "title": "Préparateur en pharmacie (H/F)",
-      "employer": "Pharmacie De La Bascule",
-      "location": "Villepinte, Seine-Saint-Denis",
-      "contract": "À vérifier",
-      "date": "2026-10-30",
-      "pay": "Non communiqué",
-      "adequation": "Moyenne",
-      "diploma": "",
-      "note": "...La pharmacie de la Bascule à Villepinte (11150) recherche préparateur/ trice. Pharmacie de village avec une · Temps plein",
-      "link": "https://fr.jooble.org/jdp/-6653303349508641495"
+      "note": "...pour recevoir le lien de connexion. Dans le cadre de notre développement, la Pharmacie à Usage Interne de l · Intérimaire",
+      "link": "https://fr.jooble.org/jdp/-3545550819903304189"
     },
     {
       "sourceId": "jb-6379647771543785827",
@@ -443,32 +373,18 @@
       "link": "https://fr.jooble.org/jdp/-6546130282301557076"
     },
     {
-      "sourceId": "jb--4670921937881080532",
+      "sourceId": "jb--6653303349508641495",
       "status": "Nouvelle",
-      "title": "Préparateur en pharmacie hospitalière - H/F",
-      "employer": "Non communiqué",
-      "location": "Antony, 92160",
+      "title": "Préparateur en pharmacie (H/F)",
+      "employer": "Pharmacie De La Bascule",
+      "location": "Villepinte, Seine-Saint-Denis",
       "contract": "À vérifier",
-      "date": "2026-11-05",
+      "date": "2026-10-30",
       "pay": "Non communiqué",
-      "adequation": "Élevée",
+      "adequation": "Moyenne",
       "diploma": "",
-      "note": "du poste : La Pharmacie à Usage Intérieur (PUI) de l'EPS Erasme répond aux besoins pharmaceutiques des patient · Temps plein",
-      "link": "https://fr.jooble.org/jdp/-4670921937881080532"
-    },
-    {
-      "sourceId": "jb-1412093487782210400",
-      "status": "Nouvelle",
-      "title": "Préparateur en Pharmacie Hospitalière en CCD 6 mois F/ H ou H/F à compter du 01/01/2027",
-      "employer": "Non communiqué",
-      "location": "Fresnes, Val-de-Marne",
-      "contract": "CDI",
-      "date": "2026-11-23",
-      "pay": "Non communiqué",
-      "adequation": "Élevée",
-      "diploma": "",
-      "note": "...pharmacien : participer dans le respect des bonnes pratiques de pharmacie hospitalière, et dans le respect · Intérimaire",
-      "link": "https://fr.jooble.org/jdp/1412093487782210400"
+      "note": "...La pharmacie de la Bascule à Villepinte (11150) recherche préparateur/ trice. Pharmacie de village avec une · Temps plein",
+      "link": "https://fr.jooble.org/jdp/-6653303349508641495"
     },
     {
       "sourceId": "jb--2828298839717881384",
