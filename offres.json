@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-20T09:52:41+00:00",
+  "updatedAt": "2026-12-21T11:27:36+00:00",
   "sources": {
     "Jooble": {
       "ok": true,
-      "count": 48,
-      "updatedAt": "2026-12-20T09:52:52+00:00"
+      "count": 43,
+      "updatedAt": "2026-12-21T11:27:44+00:00"
     }
   },
   "offers": [
@@ -93,18 +93,18 @@
       "link": "https://fr.jooble.org/jdp/-7147836850046027668"
     },
     {
-      "sourceId": "jb-4656744788474690482",
+      "sourceId": "jb--3196765296684303317",
       "status": "Nouvelle",
-      "title": "PRÉPARATEUR EN PHARMACIE (F/H) CDD 2 SEMAINE EN DÉCEMBRE",
-      "employer": "Appel Médical - Groupe Randstad",
-      "location": "Le Bourget, Seine-Saint-Denis",
-      "contract": "CDD",
-      "date": "2026-12-07",
+      "title": "Préparateur en pharmacie H/F",
+      "employer": "AB Stratégies Equilibre Inc.",
+      "location": "Paris",
+      "contract": "À vérifier",
+      "date": "2026-12-21",
       "pay": "Non communiqué",
       "adequation": "Moyenne",
       "diploma": "",
-      "note": "PRÉPARATEUR EN PHARMACIE (F/H) CDD 2 SEMAINE EN DÉCEMBRE LES CONDITIONS: Contrat : CDD du 21/12/26 au 31/12/26 · Intérimaire",
-      "link": "https://fr.jooble.org/jdp/4656744788474690482"
+      "note": "...Canada 📅 Date de début : Dès que possible 🏥 Employeur : Pharmacies partenaires d'AB Stratégies Équilibre 💊 · Temps plein",
+      "link": "https://fr.jooble.org/desc/-3196765296684303317"
     },
     {
       "sourceId": "jb-7057704874136287431",
@@ -121,32 +121,18 @@
       "link": "https://fr.jooble.org/jdp/7057704874136287431"
     },
     {
-      "sourceId": "jb-1810669080345042679",
+      "sourceId": "jb--4071996897335316661",
       "status": "À vérifier",
       "title": "Préparateur en pharmacie hospitalière H/F Chimiothérapie / Paris Ouest",
       "employer": "Madeline RH",
       "location": "Boulogne-Billancourt",
       "contract": "À vérifier",
-      "date": "2026-12-02",
+      "date": "2026-12-21",
       "pay": "Non communiqué",
       "adequation": "Élevée",
       "diploma": "",
       "note": "...internationale) et un niveau élevé de satisfaction patients. Il propose un modèle d'exercice axé sur la pha · Temps plein",
-      "link": "https://fr.jooble.org/jdp/1810669080345042679"
-    },
-    {
-      "sourceId": "jb-8503074552461806126",
-      "status": "Nouvelle",
-      "title": "Préparateur en pharmacie H/F",
-      "employer": "AB Stratégies Equilibre Inc.",
-      "location": "Paris",
-      "contract": "À vérifier",
-      "date": "2026-11-30",
-      "pay": "Non communiqué",
-      "adequation": "Moyenne",
-      "diploma": "",
-      "note": "...Québec, Canada Date de début : Dès que possible Employeur : Pharmacies partenaires d'AB Stratégies Équilibr · Temps plein",
-      "link": "https://fr.jooble.org/jdp/8503074552461806126"
+      "link": "https://fr.jooble.org/jdp/-4071996897335316661"
     },
     {
       "sourceId": "jb-1169828972075098550",
@@ -163,7 +149,7 @@
       "link": "https://fr.jooble.org/jdp/1169828972075098550"
     },
     {
-      "sourceId": "jb--953158593674636661",
+      "sourceId": "jb-5342255512696091872",
       "status": "Nouvelle",
       "title": "Préparateur en pharmacie (H/F) - pharmacie HAD",
       "employer": "FONDATION SANTE SERVICE",
@@ -173,22 +159,8 @@
       "pay": "25k € a 35k €/an",
       "adequation": "Élevée",
       "diploma": "",
-      "note": "...lien de connexion. Votre mission: Dans le cadre de notre développement, la Pharmacie à Usage Interne de la · Intérimaire",
-      "link": "https://fr.jooble.org/jdp/-953158593674636661"
-    },
-    {
-      "sourceId": "jb--608539108302423895",
-      "status": "Nouvelle",
-      "title": "Préparateur en pharmacie",
-      "employer": "VYV - Équipement Médical",
-      "location": "Paris",
-      "contract": "À vérifier",
-      "date": "2026-12-16",
-      "pay": "1 900 € a 1 970 €",
-      "adequation": "Moyenne",
-      "diploma": "",
-      "note": "Vous aimez le contact client et appréciez les journées rythmées entre conseil, vente et gestion administrative",
-      "link": "https://fr.jooble.org/jdp/-608539108302423895"
+      "note": "...pour recevoir le lien de connexion. Votre mission: Dans le cadre de son développement, la Pharmacie à Usage · Intérimaire",
+      "link": "https://fr.jooble.org/jdp/5342255512696091872"
     },
     {
       "sourceId": "jb-4660313742521245352",
@@ -205,6 +177,20 @@
       "link": "https://fr.jooble.org/jdp/4660313742521245352"
     },
     {
+      "sourceId": "jb--608539108302423895",
+      "status": "Nouvelle",
+      "title": "Préparateur en pharmacie",
+      "employer": "VYV - Équipement Médical",
+      "location": "Paris",
+      "contract": "À vérifier",
+      "date": "2026-12-16",
+      "pay": "1 900 € a 1 970 €",
+      "adequation": "Moyenne",
+      "diploma": "",
+      "note": "Vous aimez le contact client et appréciez les journées rythmées entre conseil, vente et gestion administrative",
+      "link": "https://fr.jooble.org/jdp/-608539108302423895"
+    },
+    {
       "sourceId": "jb-930508798158272533",
       "status": "À vérifier",
       "title": "Préparateur(trice) en pharmacie H/F CDD 35H SAINT DENIS...",
@@ -217,48 +203,6 @@
       "diploma": "",
       "note": "...Nous recrutons : Un(e) préparateur( trice) en pharmacie pour notre périmètre de DIAVERUM SAINT DENIS Chez D",
       "link": "https://fr.jooble.org/jdp/930508798158272533"
-    },
-    {
-      "sourceId": "jb-2426447166189230111",
-      "status": "Nouvelle",
-      "title": "Préparateur en Pharmacie Hospitalière H/F",
-      "employer": "Non communiqué",
-      "location": "Villejuif, Val-de-Marne",
-      "contract": "CDI",
-      "date": "2026-11-30",
-      "pay": "Non communiqué",
-      "adequation": "Élevée",
-      "diploma": "",
-      "note": "...français et européen de lutte contre le cancer et dans le top 10 mondial, Gustave Roussy recrute un Prépara · Temps plein",
-      "link": "https://fr.jooble.org/jdp/2426447166189230111"
-    },
-    {
-      "sourceId": "jb--186380714070363878",
-      "status": "Nouvelle",
-      "title": "Préparateur en pharmacie hospitalière F/H",
-      "employer": "Non communiqué",
-      "location": "Clamart, Hauts-de-Seine",
-      "contract": "Intérim",
-      "date": "2026-11-19",
-      "pay": "Non communiqué",
-      "adequation": "Élevée",
-      "diploma": "",
-      "note": "- Gestion, approvisionnements, préparation, détention, distribution des médicaments et des dispositifs médicau · Intérimaire",
-      "link": "https://fr.jooble.org/jdp/-186380714070363878"
-    },
-    {
-      "sourceId": "jb-3905475360707280715",
-      "status": "Nouvelle",
-      "title": "Préparateur en Pharmacie Hospitalière H/F H/F",
-      "employer": "Gustave Roussy",
-      "location": "Villejuif, Val-de-Marne",
-      "contract": "CDD",
-      "date": "2026-11-30",
-      "pay": "30k € a 50k €/an",
-      "adequation": "Élevée",
-      "diploma": "",
-      "note": "...français et européen de lutte contre le cancer et dans le top 10 mondial, Gustave Roussy recrute un Prépara · Intérimaire",
-      "link": "https://fr.jooble.org/jdp/3905475360707280715"
     },
     {
       "sourceId": "jb--7102219813392765681",
@@ -275,6 +219,66 @@
       "link": "https://fr.jooble.org/jdp/-7102219813392765681"
     },
     {
+      "sourceId": "jb--186380714070363878",
+      "status": "Nouvelle",
+      "title": "Préparateur en pharmacie hospitalière F/H",
+      "employer": "Non communiqué",
+      "location": "Clamart, Hauts-de-Seine",
+      "contract": "Intérim",
+      "date": "2026-11-19",
+      "pay": "Non communiqué",
+      "adequation": "Élevée",
+      "diploma": "",
+      "note": "- Gestion, approvisionnements, préparation, détention, distribution des médicaments et des dispositifs médicau · Intérimaire",
+      "link": "https://fr.jooble.org/jdp/-186380714070363878"
+    },
+    {
+      "sourceId": "jb-2426447166189230111",
+      "status": "Nouvelle",
+      "title": "Préparateur en Pharmacie Hospitalière H/F",
+      "employer": "Non communiqué",
+      "location": "Villejuif, Val-de-Marne",
+      "contract": "CDI",
+      "date": "2026-11-30",
+      "pay": "Non communiqué",
+      "adequation": "Élevée",
+      "diploma": "",
+      "note": "...français et européen de lutte contre le cancer et dans le top 10 mondial, Gustave Roussy recrute un Prépara · Temps plein",
+      "link": "https://fr.jooble.org/jdp/2426447166189230111"
+    },
+    {
+      "sourceId": "jb--787975598229876396",
+      "status": "Nouvelle",
+      "title": "Préparateur en Pharmacie Hospitalière - Secteur DMS F/H",
+      "employer": "Non communiqué",
+      "location": "Garches, Hauts-de-Seine",
+      "contract": "Intérim",
+      "date": "2026-11-30",
+      "pay": "Non communiqué",
+      "adequation": "Moyenne",
+      "diploma": "",
+      "note": "...fonctionnement de l'établissement, la gestion, les approvisionnements, la préparation, la détention, la dis · Intérimaire",
+      "link": "https://fr.jooble.org/jdp/-787975598229876396"
+    },
+    {
+      "sourceId": "jb-3905475360707280715",
+      "status": "Nouvelle",
+      "title": "Préparateur en Pharmacie Hospitalière H/F H/F",
+      "employer": "Gustave Roussy",
+      "location": "Villejuif, Val-de-Marne",
+      "contract": "CDD",
+      "date": "2026-11-30",
+      "pay": "30k € a 50k €/an",
+      "adequation": "Élevée",
+      "diploma": "",
+      "note": "...français et européen de lutte contre le cancer et dans le top 10 mondial, Gustave Roussy recrute un Prépara · Intérimaire",
+      "link": "https://fr.jooble.org/jdp/3905475360707280715",
+      "sourceIds": [
+        "jb-3905475360707280715",
+        "jb-8406520456092366632"
+      ]
+    },
+    {
       "sourceId": "jb--6334375611401776335",
       "status": "Nouvelle",
       "title": "Préparateur en pharmacie",
@@ -287,24 +291,6 @@
       "diploma": "",
       "note": "...et mène actuellement un ambitieux projet de modernisation de ses infrastructures. Sous la responsabilité du · Temps plein",
       "link": "https://fr.jooble.org/jdp/-6334375611401776335"
-    },
-    {
-      "sourceId": "jb-7455479944963719616",
-      "status": "Nouvelle",
-      "title": "Préparateur en Pharmacie Hospitalière - Secteur DMS F/H",
-      "employer": "PARIS SACLAY - POINCARE",
-      "location": "Garches, Hauts-de-Seine",
-      "contract": "Intérim",
-      "date": "2026-11-30",
-      "pay": "2 000 € a 4 100 €",
-      "adequation": "Moyenne",
-      "diploma": "",
-      "note": "...fonctionnement de l'établissement, la gestion, les approvisionnements, la préparation, la détention, la dis · Intérimaire",
-      "link": "https://fr.jooble.org/jdp/7455479944963719616",
-      "sourceIds": [
-        "jb-7455479944963719616",
-        "jb--787975598229876396"
-      ]
     },
     {
       "sourceId": "jb--3494721964677882311",
@@ -321,50 +307,18 @@
       "link": "https://fr.jooble.org/jdp/-3494721964677882311"
     },
     {
-      "sourceId": "jb--8504627101728341162",
+      "sourceId": "jb--6031963771065818169",
       "status": "Nouvelle",
-      "title": "PRÉPARATEUR EN PHARMACIE (F/H) INTÉRIM DÉCEMBRE-JANVIER",
-      "employer": "Appel Médical",
-      "location": "Créteil, Val-de-Marne",
-      "contract": "Intérim",
-      "date": "2026-12-18",
+      "title": "Encadrant Préparateur en Pharmacie F/H",
+      "employer": "AP-HP Hospitalisation à domicile (HAD)",
+      "location": "Charenton-le-Pont, Val-de-Marne",
+      "contract": "À vérifier",
+      "date": "2026-12-01",
       "pay": "Non communiqué",
-      "adequation": "Moyenne",
+      "adequation": "Élevée",
       "diploma": "",
-      "note": "...16h30 Temps plein du lundi au vendredi - Vous réaliserez les préparations injectables en zone à atmosphère · Intérimaire",
-      "link": "https://fr.jooble.org/jdp/-8504627101728341162",
-      "sourceIds": [
-        "jb--8504627101728341162",
-        "jb--7358347686805153200"
-      ]
-    },
-    {
-      "sourceId": "jb--1793428547811766674",
-      "status": "Nouvelle",
-      "title": "préparateur en pharmacie (f/h) cdd mars 2027.",
-      "employer": "Randstad",
-      "location": "L'Haÿ-les-Roses, Val-de-Marne",
-      "contract": "CDD",
-      "date": "2026-12-17",
-      "pay": "16 €/heure",
-      "adequation": "Moyenne",
-      "diploma": "",
-      "note": "...du poste CDD du 15 mars au 9 avril 2027. Du lundi au vendredi, 9h-17h avec 1h de pause. Équipe: 2 pharmacie",
-      "link": "https://fr.jooble.org/jdp/-1793428547811766674"
-    },
-    {
-      "sourceId": "jb--7315094083140656579",
-      "status": "Nouvelle",
-      "title": "Préparateur en Pharmacie - Secteur Dispositif médicaux (H/F)",
-      "employer": "Hôpital Marie-Lannelongue",
-      "location": "Le Plessis-Robinson, Hauts-de-Seine",
-      "contract": "CDD",
-      "date": "2026-12-08",
-      "pay": "Non communiqué",
-      "adequation": "Moyenne",
-      "diploma": "",
-      "note": "...expertise et d’innovation. Description du poste Il s'agit d'un CDD de 6 mois. Rattaché au service Pharmacie",
-      "link": "https://fr.jooble.org/jdp/-7315094083140656579"
+      "note": "...en étant garant de la qualité, sécurité et continuité des activités de la PUI. · Planifier et assurer le su · Temps plein",
+      "link": "https://fr.jooble.org/jdp/-6031963771065818169"
     },
     {
       "sourceId": "jb--6529941912398800536",
@@ -381,32 +335,18 @@
       "link": "https://fr.jooble.org/jdp/-6529941912398800536"
     },
     {
-      "sourceId": "jb--1095146037304266649",
+      "sourceId": "jb-809124743438916932",
       "status": "Nouvelle",
-      "title": "Préparateur en pharmacie bloc opératoire temps plein H/F",
-      "employer": "Non communiqué",
-      "location": "Nogent-sur-Marne, Val-de-Marne",
-      "contract": "À vérifier",
-      "date": "2026-12-07",
-      "pay": "Non communiqué",
-      "adequation": "Élevée",
+      "title": "préparateur en pharmacie (f/h) intérim décembre-janvier.",
+      "employer": "Randstad",
+      "location": "Créteil, Val-de-Marne",
+      "contract": "Intérim",
+      "date": "2026-12-17",
+      "pay": "20 €/heure",
+      "adequation": "Moyenne",
       "diploma": "",
-      "note": "...'une équipe pluridisciplinaire, sous la responsabilité de la pharmacie et en collaboration avec la chef de · Temps plein",
-      "link": "https://fr.jooble.org/jdp/-1095146037304266649"
-    },
-    {
-      "sourceId": "jb--4956249680090652134",
-      "status": "Nouvelle",
-      "title": "Préparateur en pharmacie en EHPAD",
-      "employer": "GCSMS Ehpad Publics Du Val De Marne",
-      "location": "Fontenay-sous-Bois, Val-de-Marne",
-      "contract": "À vérifier",
-      "date": "2026-12-13",
-      "pay": "Non communiqué",
-      "adequation": "Élevée",
-      "diploma": "",
-      "note": "...Nous recherchons un préparateur ou une préparatrice pour rejoindre notre équipe dynamique au sein de notre · Temps plein",
-      "link": "https://fr.jooble.org/jdp/-4956249680090652134"
+      "note": "...16h30 Temps plein du lundi au vendredi - Vous réaliserez les préparations injectables en zone à atmosphère",
+      "link": "https://fr.jooble.org/jdp/809124743438916932"
     },
     {
       "sourceId": "jb-3104340916041787650",
@@ -423,18 +363,46 @@
       "link": "https://fr.jooble.org/jdp/3104340916041787650"
     },
     {
-      "sourceId": "jb-1877579972344052562",
+      "sourceId": "jb--7315094083140656579",
       "status": "Nouvelle",
-      "title": "Cadre Préparateur en pharmacie hospitalière (F/H) - Paris (75)",
-      "employer": "Michael Page France",
-      "location": "Paris",
+      "title": "Préparateur en Pharmacie - Secteur Dispositif médicaux (H/F)",
+      "employer": "Hôpital Marie-Lannelongue",
+      "location": "Le Plessis-Robinson, Hauts-de-Seine",
+      "contract": "CDD",
+      "date": "2026-12-08",
+      "pay": "Non communiqué",
+      "adequation": "Moyenne",
+      "diploma": "",
+      "note": "...expertise et d’innovation. Description du poste Il s'agit d'un CDD de 6 mois. Rattaché au service Pharmacie",
+      "link": "https://fr.jooble.org/jdp/-7315094083140656579"
+    },
+    {
+      "sourceId": "jb--1793428547811766674",
+      "status": "Nouvelle",
+      "title": "préparateur en pharmacie (f/h) cdd mars 2027.",
+      "employer": "Randstad",
+      "location": "L'Haÿ-les-Roses, Val-de-Marne",
+      "contract": "CDD",
+      "date": "2026-12-17",
+      "pay": "16 €/heure",
+      "adequation": "Moyenne",
+      "diploma": "",
+      "note": "...du poste CDD du 15 mars au 9 avril 2027. Du lundi au vendredi, 9h-17h avec 1h de pause. Équipe: 2 pharmacie",
+      "link": "https://fr.jooble.org/jdp/-1793428547811766674"
+    },
+    {
+      "sourceId": "jb--1095146037304266649",
+      "status": "Nouvelle",
+      "title": "Préparateur en pharmacie bloc opératoire temps plein H/F",
+      "employer": "Non communiqué",
+      "location": "Nogent-sur-Marne, Val-de-Marne",
       "contract": "À vérifier",
-      "date": "2026-12-13",
+      "date": "2026-12-07",
       "pay": "Non communiqué",
       "adequation": "Élevée",
       "diploma": "",
-      "note": "...Management d'une équipe de 22 professionnels en pharmacie hospitalière Notre client est un établissement ho · Temps plein",
-      "link": "https://fr.jooble.org/jdp/1877579972344052562"
+      "note": "...'une équipe pluridisciplinaire, sous la responsabilité de la pharmacie et en collaboration avec la chef de · Temps plein",
+      "link": "https://fr.jooble.org/jdp/-1095146037304266649"
     },
     {
       "sourceId": "jb-7002172572683216557",
@@ -493,20 +461,6 @@
       "link": "https://fr.jooble.org/jdp/5530915656316448045"
     },
     {
-      "sourceId": "jb-1405002025583569030",
-      "status": "Nouvelle",
-      "title": "Préparateur en pharmacie hospitalière - h/f",
-      "employer": "EPS Erasme",
-      "location": "Antony, 92160",
-      "contract": "À vérifier",
-      "date": "2026-11-05",
-      "pay": "Non communiqué",
-      "adequation": "Élevée",
-      "diploma": "",
-      "note": "...des soins en psychiatrie. Description du poste : La Pharmacie à Usage Intérieur (PUI) de l’EPS Erasme répon · Temps plein",
-      "link": "https://fr.jooble.org/jdp/1405002025583569030"
-    },
-    {
       "sourceId": "jb-4846413678853950166",
       "status": "Nouvelle",
       "title": "Préparateur en pharmacie UPC - H/F",
@@ -535,20 +489,6 @@
       "link": "https://fr.jooble.org/jdp/-4885683019949233928"
     },
     {
-      "sourceId": "jb--3196765296684303317",
-      "status": "Nouvelle",
-      "title": "Préparateur en pharmacie H/F",
-      "employer": "AB Stratégies Equilibre Inc.",
-      "location": "Paris",
-      "contract": "À vérifier",
-      "date": "2026-12-19",
-      "pay": "Non communiqué",
-      "adequation": "Moyenne",
-      "diploma": "",
-      "note": "...Canada 📅 Date de début : Dès que possible 🏥 Employeur : Pharmacies partenaires d'AB Stratégies Équilibre 💊 · Temps plein",
-      "link": "https://fr.jooble.org/desc/-3196765296684303317"
-    },
-    {
       "sourceId": "jb--143719344337534613",
       "status": "Nouvelle",
       "title": "Préparateur en pharmacie (H/F) - pharmacie HAD",
@@ -561,6 +501,20 @@
       "diploma": "",
       "note": "...fondation-santeservice.fr pour recevoir le lien de connexion. Dans le cadre de son développement, la Pharma · Intérimaire",
       "link": "https://fr.jooble.org/jdp/-143719344337534613"
+    },
+    {
+      "sourceId": "jb-8503074552461806126",
+      "status": "Nouvelle",
+      "title": "Préparateur en pharmacie H/F",
+      "employer": "AB Stratégies Equilibre Inc.",
+      "location": "Paris",
+      "contract": "À vérifier",
+      "date": "2026-11-30",
+      "pay": "Non communiqué",
+      "adequation": "Moyenne",
+      "diploma": "",
+      "note": "...Québec, Canada Date de début : Dès que possible Employeur : Pharmacies partenaires d'AB Stratégies Équilibr · Temps plein",
+      "link": "https://fr.jooble.org/jdp/8503074552461806126"
     },
     {
       "sourceId": "jb--6546130282301557076",
@@ -589,20 +543,6 @@
       "diploma": "",
       "note": "... Pharmacie de quartier située à Villemomble (93) recherche un Préparateur en Pharmacie (H/F) pour rejoindre · Temps plein",
       "link": "https://fr.jooble.org/jdp/5667851964125844528"
-    },
-    {
-      "sourceId": "jb--4670921937881080532",
-      "status": "Nouvelle",
-      "title": "Préparateur en pharmacie hospitalière - H/F",
-      "employer": "Non communiqué",
-      "location": "Antony, 92160",
-      "contract": "À vérifier",
-      "date": "2026-11-05",
-      "pay": "Non communiqué",
-      "adequation": "Élevée",
-      "diploma": "",
-      "note": "du poste : La Pharmacie à Usage Intérieur (PUI) de l'EPS Erasme répond aux besoins pharmaceutiques des patient · Temps plein",
-      "link": "https://fr.jooble.org/jdp/-4670921937881080532"
     },
     {
       "sourceId": "jb-1412093487782210400",
